@@ -1,0 +1,49 @@
+{
+  "v8path": "C:\\Program Files\\1cv8\\8.3.27.1688\\bin",
+  "databases": [
+    {
+      "id": "ut_dev",
+      "name": "УТ — Разработка",
+      "type": "file",
+      "path": "D:\\Bases\\UT_DEV",
+      "user": "Администратор",
+      "password": "",
+      "aliases": ["dev", "разработка"],
+      "branches": ["dev", "develop", "feature/*"],
+      "configSrc": "ut/src",
+      "extensions": [
+        {
+          "name": "Доработки",
+          "src": "ut.Доработки/src"
+        },
+        {
+          "name": "Интеграция",
+          "src": "ut.Интеграция/src"
+        }
+      ]
+    },
+    {
+      "id": "ut_stage",
+      "name": "УТ — Приёмка",
+      "type": "server",
+      "server": "srv-1c:1541",
+      "ref": "UT_STAGE",
+      "user": "Администратор",
+      "password": "secret://env/UT_STAGE_PASSWORD",
+      "aliases": ["stage", "приёмка"],
+      "branches": ["release/*"],
+      "configSrc": "ut/src",
+      "extensions": [
+        {
+          "name": "Доработки",
+          "src": "ut.Доработки/src"
+        },
+        {
+          "name": "Интеграция",
+          "src": "ut.Интеграция/src"
+        }
+      ]
+    }
+  ],
+  "default": "ut_dev"
+}
