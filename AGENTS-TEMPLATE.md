@@ -6,10 +6,6 @@
 
 - `<configAlias>/src` — основная конфигурация `<base-name>`.
 - `<configAlias>.<ExactExtensionName>/src` — прикладное расширение `<ExactExtensionName>`.
-<!-- feature:yaxunit:start -->
-- `<configAlias>.YAxUnit/src` — тестовый движок; не изменять код, метаданные и другие файлы расширения `YAxUnit`.
-- `<configAlias>.tests/src` — расширение для тестов проекта.
-<!-- feature:yaxunit:end -->
 - XML-исходники созданы Конфигуратором 1С, это не EDT-проект.
 
 ## Границы изменений
@@ -45,7 +41,6 @@
 - Создание или запуск тестов, включая UI-проверки через web-test — `.opencode/rules/testing.md`. Также прочитать: `.opencode/rules/verification.md`.
 - Изменение записи, проведения, ответственного чтения, блокировок или фоновой обработки данных — `.opencode/rules/transactions.md`. Также прочитать: `.opencode/rules/verification.md`.
 - Любая правка или явный запрос ревью заданного diff, файлов или готового архитектурного решения — `.opencode/rules/verification.md`.
-- Создание или запуск тестов YAxUnit, включая команду /yaxunit-test — `.opencode/rules/yaxunit.md`. Также прочитать: `.opencode/rules/testing.md`.
 <!-- dev-agent:routes:end -->
 
 - Добавлять маршруты по всем затронутым артефактам: например, реквизит и форма → метаданные + форма + XML; изменение обработчика формы → форма + BSL; создание метода → дополнительно структура модуля; запись/проведение → дополнительно транзакции.
